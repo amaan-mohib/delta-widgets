@@ -1,3 +1,7 @@
+---
+description: "The three ways to build a Delta Widgets widget: the drag-and-drop Visual Editor, custom HTML/CSS/JS widgets, and URL widgets that embed a webpage."
+---
+
 # Overview
 
 Delta Widgets supports three different ways to create widgets. You can choose the method that best fits your use case — whether you prefer drag-and-drop building, writing your own HTML/CSS, or simply embedding an existing webpage.

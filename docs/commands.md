@@ -1,3 +1,7 @@
+---
+description: "Reference for the Tauri commands Delta Widgets exposes to custom HTML widgets, such as get_media and get_system_info, with usage examples."
+---
+
 # Tauri Commands
 
 Delta Widgets uses Tauri's `invoke` API to bridge the frontend (UI) with Rust backend logic.

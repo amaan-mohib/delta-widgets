@@ -1,3 +1,7 @@
+---
+description: "Fix common Delta Widgets problems: the app hiding in the tray, widgets missing from the desktop, media or audio not updating, and other FAQs."
+---
+
 # Troubleshooting & FAQ
 
 ## The app "disappeared" after I closed the window

@@ -1,6 +1,8 @@
-# AI Assistant
+---
+description: "Use the optional Delta Widgets AI assistant (bring your own key) to generate and edit widgets from a chat prompt and ask about your media history."
+---
 
-<img src="./img/ss-assistant.png" alt="assistant" width="350">
+# AI Assistant
 
 Delta Widgets ships with an **optional** AI assistant that can generate and edit widgets for you from a chat prompt, and answer questions about your media history.
 
