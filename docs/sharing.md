@@ -1,12 +1,16 @@
+---
+description: "How to share Delta Widgets Visual Editor, HTML and URL widgets with others, plus the Audio Visualizer component: its types and properties."
+---
+
 # Sharing Widgets & Audio Visualizer
 
 ## Sharing widgets
 
-!!! tip "Community Gallery — coming soon"
+!!! tip "Community Gallery"
 
-    A **community gallery** is launching soon: you'll be able to **upload your widgets — all three types (Visual Editor, HTML, and URL) — directly from the app**, and discover widgets shared by others. [**Join the waitlist »**](https://forms.gle/Y7ni54Eknp599nG6A)
+    The **Community Gallery** is publicly available. Browse and install widgets, or publish your own directly from the app. [**Open the Community Gallery »**](https://gallery.deltawidgets.com/)
 
-Until the gallery ships, there's no one-click publish-to-the-world button — but a widget is just a **self-contained folder** under your app data directory, so you can share widgets today and install them through the **Add** menu.
+You can also share a widget manually: each widget is a **self-contained folder** under your app data directory, so you can send it to others for installation through the **Add** menu.
 
 ```
 <app data>/widgets/<key>/     # manifest.json + any files/ and assets
@@ -44,24 +48,24 @@ The **Audio Visualizer** component (`audio-visualizer`) renders live system audi
 
 Choose a visualization style in the component's **Type** property:
 
-| Type | Value | Description |
-|---|---|---|
-| **Bar** | `bar` | Soundbar-style vertical bars (default) |
-| **Waveform** | `waveform` | Continuous waveform line |
+| Type                | Value             | Description                               |
+| ------------------- | ----------------- | ----------------------------------------- |
+| **Bar**             | `bar`             | Soundbar-style vertical bars (default)    |
+| **Waveform**        | `waveform`        | Continuous waveform line                  |
 | **Filled Waveform** | `waveform-filled` | Waveform line with a filled area below it |
 
 ### Properties
 
-| Property | Default | Notes |
-|---|---|---|
-| Height (px) | `300` | Canvas height |
-| Width (px) | `800` | Canvas width |
-| Type | `bar` | See table above |
-| Amplitude Multiplier | `1` | Scales the visual amplitude |
-| Stroke Width (px) | `1` | Line/bar thickness |
-| Stroke Color | `#fff` | Line/bar color |
-| Stroke Gap | `2` | Gap between bars |
-| Fill Color | `#fff` | **Filled Waveform only** — the fill color under the line |
+| Property             | Default | Notes                                                    |
+| -------------------- | ------- | -------------------------------------------------------- |
+| Height (px)          | `300`   | Canvas height                                            |
+| Width (px)           | `800`   | Canvas width                                             |
+| Type                 | `bar`   | See table above                                          |
+| Amplitude Multiplier | `1`     | Scales the visual amplitude                              |
+| Stroke Width (px)    | `1`     | Line/bar thickness                                       |
+| Stroke Color         | `#fff`  | Line/bar color                                           |
+| Stroke Gap           | `2`     | Gap between bars                                         |
+| Fill Color           | `#fff`  | **Filled Waveform only** — the fill color under the line |
 
 !!! info "How it works"
 

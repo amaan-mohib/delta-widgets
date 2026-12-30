@@ -1,3 +1,7 @@
+---
+description: "Delta Widgets documentation: a free, open-source desktop widget maker for Windows. Build widgets with drag and drop, custom HTML/CSS, or any webpage."
+---
+
 # Introduction
 
 Welcome to the **Delta Widgets Wiki**
@@ -16,7 +20,7 @@ It lets you create desktop widgets with **drag & drop**, **custom HTML/CSS**, an
 - **Expressions & Variables:** Use handlebar-like syntax like `{{time:HH:mm}}` or `{{media:title}}` to embed live values in text and images.
 - **AI Assistant _(optional, BYOK)_:** Generate and edit widgets from a chat prompt using your own OpenAI / Anthropic / Google / Ollama / OpenRouter key. See the [AI Assistant](ai-assistant.md).
 - **Tauri Integration:** Access native commands for system/media/audio info inside HTML widgets — see [Commands](commands.md) and [Events](events.md).
-- **Community Gallery _(coming soon)_:** Upload and discover Visual Editor, HTML, and URL widgets right from the app. [Join the waitlist »](https://forms.gle/Y7ni54Eknp599nG6A)
+- **Community Gallery:** Upload and discover Visual Editor, HTML, and URL widgets right from the app. [Open the Community Gallery »](https://gallery.deltawidgets.com/)
 
 ---
 

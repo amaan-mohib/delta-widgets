@@ -1,3 +1,7 @@
+---
+description: "Install Delta Widgets on Windows and create your first desktop widget: download the installer, open the app, and publish a widget in minutes."
+---
+
 # Getting Started
 
 This guide will help you **install Delta Widgets** and create your very first widget.

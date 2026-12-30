@@ -1,3 +1,7 @@
+---
+description: "Delta Widgets settings explained: general, tray, theme, weather and update options, where the app stores your widgets and data on disk, and its telemetry."
+---
+
 # Settings & Data
 
 Settings live in the **main window** (open it from the tray if it's hidden). This page also documents where Delta Widgets stores your data and what telemetry it sends.
@@ -68,20 +72,20 @@ Delta Widgets sends **anonymous usage analytics** to Mixpanel.
 
 Everything is stored locally under the app data directory for the bundle id `com.delta-widgets.app`:
 
-| OS | Path |
-|---|---|
-| **Windows** | `%APPDATA%\com.delta-widgets.app\` |
-| **macOS** | `~/Library/Application Support/com.delta-widgets.app/` |
-| **Linux** | `~/.config/com.delta-widgets.app/` |
+| OS          | Path                                                   |
+| ----------- | ------------------------------------------------------ |
+| **Windows** | `%APPDATA%\com.delta-widgets.app\`                     |
+| **macOS**   | `~/Library/Application Support/com.delta-widgets.app/` |
+| **Linux**   | `~/.config/com.delta-widgets.app/`                     |
 
 Inside it:
 
-| Path | Contents |
-|---|---|
-| `widgets/` | One folder per widget (`<key>/manifest.json` + assets). See the [Manifest Reference](manifest.md). |
-| `store.json` | App settings (theme, autostart, AI model configs *without* keys, etc.). |
-| `delta_widgets.db` | SQLite database (WAL mode) for [AI](ai-assistant.md) chats/messages and media history. |
-| `.migrations.json` | Tracks which manifest migrations have run. |
+| Path               | Contents                                                                                           |
+| ------------------ | -------------------------------------------------------------------------------------------------- |
+| `widgets/`         | One folder per widget (`<key>/manifest.json` + assets). See the [Manifest Reference](manifest.md). |
+| `store.json`       | App settings (theme, autostart, AI model configs _without_ keys, etc.).                            |
+| `delta_widgets.db` | SQLite database (WAL mode) for [AI](ai-assistant.md) chats/messages and media history.             |
+| `.migrations.json` | Tracks which manifest migrations have run.                                                         |
 
 !!! tip "Backup"
 

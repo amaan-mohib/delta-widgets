@@ -1,3 +1,7 @@
+---
+description: "Reference for Delta Widgets Tauri events like media_updated and audio-samples: how to start listeners and subscribe from custom HTML widgets."
+---
+
 # Tauri Events
 
 Some widgets need to react to system changes (e.g., media playback, system audio samples). For this, Delta Widgets exposes Tauri events that you can subscribe to. Widgets can also emit widget-management events to the main window.

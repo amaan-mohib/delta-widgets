@@ -1,3 +1,7 @@
+---
+description: "Contribute to Delta Widgets: the Tauri v2, Rust, React and TypeScript architecture, multi-window setup, manifest model, and development workflow."
+---
+
 # Contributing & Architecture
 
 Thanks for your interest in improving Delta Widgets! For the contribution process (issues, branches, pull requests, code of conduct), see [CONTRIBUTING.md](https://github.com/amaan-mohib/delta-widgets/blob/main/CONTRIBUTING.md). This page is an orientation to the codebase for new contributors.

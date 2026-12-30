@@ -1,11 +1,15 @@
+---
+description: "Useful Delta Widgets links and resources: the website, GitHub repository, latest release, community gallery, documentation, and the projects it is built with."
+---
+
 # Resources
 
 ## Links
 
-- 🌐 [Website](https://delta-widgets.vercel.app/)
+- 🌐 [Website](https://deltawidgets.com/)
 - 🐙 [GitHub Repository](https://github.com/amaan-mohib/delta-widgets)
 - ⬇️ [Latest Release](https://github.com/amaan-mohib/delta-widgets/releases/latest)
-- 🖼️ [Community Gallery Waitlist](https://forms.gle/Y7ni54Eknp599nG6A) _(coming soon)_
+- 🖼️ [Community Gallery](https://gallery.deltawidgets.com/)
 - ☕ [Buy Me a Coffee](https://buymeacoffee.com/amaan.mohib)
 
 ## Documentation

@@ -2,6 +2,7 @@
 
 site_name: Delta Widgets Wiki
 site_url: https://docs.deltawidgets.com/
+site_description: Documentation for Delta Widgets, a free and open-source desktop widget maker for Windows built with Tauri and Rust.
 repo_name: amaan-mohib/delta-widgets
 repo_url: https://github.com/amaan-mohib/delta-widgets
 edit_uri: edit/main/docs/
@@ -20,6 +21,7 @@ plugins:
 
 theme:
   name: material
+  custom_dir: overrides
   logo: img/icon.png
   features:
     - announce.dismiss
