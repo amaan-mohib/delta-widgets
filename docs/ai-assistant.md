@@ -4,6 +4,8 @@ description: "Use the optional Delta Widgets AI assistant (bring your own key) t
 
 # AI Assistant
 
+<img src="./img/ss-assistant.png" alt="assistant" width="350">
+
 Delta Widgets ships with an **optional** AI assistant that can generate and edit widgets for you from a chat prompt, and answer questions about your media history.
 
 !!! info "Completely optional (BYOK)"
